@@ -1,6 +1,6 @@
 Welcome to the puzzles wiki!
 
-HTML CSS:
+HTML CSS:<br>
 Indentation
 Indent by 2 spaces at a time.
 Capitalization
